@@ -1,5 +1,7 @@
 # Open-Set Recognition for Unknown DDoS Attack Detection (CNN1D + Reciprocal Points Learning)
 
+> Academic team project, Dept. of CSE-DS, Malla Reddy College of Engineering (2025-26).
+
 Detecting both **known** and **previously unseen** DDoS attacks with a 1D CNN combined with Open-Set Recognition (OSR) and Reciprocal Points Learning (RPL).
 
 ## Overview
